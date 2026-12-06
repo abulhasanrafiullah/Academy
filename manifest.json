@@ -1,0 +1,16 @@
+{
+  "name": "Rafi Islamic Academy",
+  "short_name": "Rafi Academy",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101d35",
+  "theme_color": "#101d35",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
